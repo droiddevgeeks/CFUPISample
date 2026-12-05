@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#9B6BEF</color>
+    <color name="brand_dark">#7C4FD6</color>
+    <color name="brand_tint">#2A2140</color>
+
+    <color name="surface_bg">#121016</color>
+    <color name="card_bg">#1E1B24</color>
+    <color name="text_primary">#F2EEF8</color>
+    <color name="text_secondary">#A8A1B5</color>
+    <color name="divider">#2C2833</color>
+
+    <color name="success">#2BB673</color>
+    <color name="success_tint">#10331F</color>
+    <color name="failure">#F0625A</color>
+    <color name="failure_tint">#3A1715</color>
+</resources>

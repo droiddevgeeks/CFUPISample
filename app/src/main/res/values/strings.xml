@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Cashfree Test UPI</string>
+    <string name="app_name">Cashfree UPI Simulator</string>
 
     <!-- Common -->
     <string name="sandbox_badge">Cashfree UPI · Sandbox</string>

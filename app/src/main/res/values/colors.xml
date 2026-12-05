@@ -24,4 +24,9 @@
     <!-- Scanner -->
     <color name="scanner_mask">#A6000000</color>
     <color name="scanner_chip">#33FFFFFF</color>
+
+    <!-- Legacy palette (from master) -->
+    <color name="colorPrimary">#784BD2</color>
+    <color name="colorPrimaryDark">#784BD2</color>
+    <color name="colorAccent">#FF4081</color>
 </resources>

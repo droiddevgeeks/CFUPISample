@@ -31,15 +31,21 @@ data class UpiPayment(
 
     companion object {
         private const val SIMULATOR_HOST = "payments-test.cashfree.com"
-        private const val SIMULATOR_PATH = "/pgbillpayuiapi/simulator"
+        private val SIMULATOR_PATHS = listOf(
+            "/pgbillpayuiapi/simulator",
+            "/subs-checkout/checkout/simulator",
+        )
 
+        /** Same links the manifest routes to PaymentActivity. */
         fun isSupported(uri: Uri?): Boolean {
             if (uri == null) return false
             val scheme = uri.scheme?.lowercase()
             val host = uri.host?.lowercase()
-            return (scheme == "upi" && host == "pay") ||
+            val path = uri.path.orEmpty()
+            return (scheme == "upi" && (host == "pay" || host == "mandate")) ||
+                (scheme == "nb" && host == "pay") ||
                 (scheme == "https" && host == SIMULATOR_HOST &&
-                    uri.path.orEmpty().startsWith(SIMULATOR_PATH))
+                    SIMULATOR_PATHS.any { path.startsWith(it) })
         }
 
         fun from(uri: Uri?): UpiPayment {

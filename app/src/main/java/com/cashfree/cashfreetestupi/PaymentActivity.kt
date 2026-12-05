@@ -16,7 +16,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
-import com.cashfree.cashfreetestupi.databinding.ActivityMainBinding
+import com.cashfree.cashfreetestupi.databinding.ActivityPaymentBinding
 import com.cashfree.cashfreetestupi.databinding.ItemDetailRowBinding
 import com.cashfree.cashfreetestupi.model.EntitySimulation
 import com.cashfree.cashfreetestupi.model.FailureReason
@@ -35,9 +35,9 @@ import org.json.JSONObject
  * Handles `upi://pay` deeplinks (from merchant apps or the scanner) and lets the
  * tester resolve the payment as success / failure via the Cashfree simulate API.
  */
-class MainActivity : AppCompatActivity() {
+class PaymentActivity : AppCompatActivity() {
 
-    private lateinit var binding: ActivityMainBinding
+    private lateinit var binding: ActivityPaymentBinding
     private var payment = UpiPayment()
     private var selectedReason = FailureReason.FAILED
     private var isProcessing = false
@@ -47,8 +47,9 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        binding = ActivityMainBinding.inflate(layoutInflater)
+        binding = ActivityPaymentBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        padForSystemBars()
 
         payment = UpiPayment.from(intent?.data)
 
@@ -75,7 +76,7 @@ class MainActivity : AppCompatActivity() {
         tvAmount.text = payment.formattedAmount ?: getString(R.string.amount_not_set)
         if (payment.formattedAmount == null) {
             tvAmount.textSize = 24f
-            tvAmount.setTextColor(ContextCompat.getColor(this@MainActivity, R.color.text_secondary))
+            tvAmount.setTextColor(ContextCompat.getColor(this@PaymentActivity, R.color.text_secondary))
         }
 
         tvNote.text = payment.note
@@ -175,7 +176,7 @@ class MainActivity : AppCompatActivity() {
             if (showResult) {
                 showResult(finalStatus, reason = error ?: errorCode?.label)
             } else {
-                error?.let { Toast.makeText(this@MainActivity, it, Toast.LENGTH_LONG).show() }
+                error?.let { Toast.makeText(this@PaymentActivity, it, Toast.LENGTH_LONG).show() }
                 sendStatus(finalStatus)
             }
         }
@@ -236,6 +237,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         window.statusBarColor = color
+        window.decorView.setBackgroundColor(color) // Android 15+: the status bar strip shows this
         WindowInsetsControllerCompat(window, binding.root).isAppearanceLightStatusBars = false
     }
 

@@ -83,6 +83,7 @@ class ScannerActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityScannerBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        padForSystemBars()
         analysisExecutor = Executors.newSingleThreadExecutor()
 
         binding.overlay.frameSizeRatio = FRAME_SIZE
@@ -279,7 +280,7 @@ class ScannerActivity : AppCompatActivity() {
     }
 
     private fun openPayment(uri: Uri) {
-        startActivity(Intent(Intent.ACTION_VIEW, uri, this, MainActivity::class.java))
+        startActivity(Intent(Intent.ACTION_VIEW, uri, this, PaymentActivity::class.java))
     }
 
     // endregion

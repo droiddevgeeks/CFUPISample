@@ -2,6 +2,30 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="brand">#6930CA</color>
+    <color name="brand_dark">#4E1FA3</color>
+    <color name="brand_tint">#EFE8FB</color>
+
+    <!-- Surfaces & text -->
+    <color name="surface_bg">#F4F2F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1523</color>
+    <color name="text_secondary">#6B6577</color>
+    <color name="divider">#ECE8F3</color>
+
+    <!-- Status -->
+    <color name="success">#12A150</color>
+    <color name="success_tint">#E7F6EE</color>
+    <color name="failure">#D93025</color>
+    <color name="failure_tint">#FDECEA</color>
+
+    <!-- Scanner -->
+    <color name="scanner_mask">#A6000000</color>
+    <color name="scanner_chip">#33FFFFFF</color>
+
+    <!-- Legacy palette (from master) -->
     <color name="colorPrimary">#784BD2</color>
     <color name="colorPrimaryDark">#784BD2</color>
     <color name="colorAccent">#FF4081</color>

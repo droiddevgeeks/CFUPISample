@@ -1,3 +1,64 @@
 <resources>
     <string name="app_name">Cashfree UPI Simulator</string>
+
+    <!-- Common -->
+    <string name="sandbox_badge">Cashfree UPI · Sandbox</string>
+    <string name="sandbox_footnote">Sandbox only · no real money moves</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Scan &amp; Pay</string>
+    <string name="scan_hint">Align the QR code inside the frame</string>
+    <string name="toggle_flash">Toggle flashlight</string>
+    <string name="sheet_title">Scan any UPI QR</string>
+    <string name="sheet_subtitle">Point at a Cashfree sandbox checkout QR to pay</string>
+    <string name="paste_link_title">Paste a UPI link</string>
+    <string name="paste_link_subtitle">Test a upi://pay deeplink without scanning</string>
+    <string name="paste_link_hint">upi://pay?pa=…</string>
+    <string name="paste_link_invalid">Enter a valid upi://pay link</string>
+    <string name="not_upi_qr">That isn\'t a UPI QR code. Try another one.</string>
+    <string name="not_upi_qr_with_value">Not a UPI QR: %1$s</string>
+    <string name="camera_needed_title">Camera access needed</string>
+    <string name="camera_needed_body">Allow camera access to scan UPI QR codes. You can still paste a UPI link below.</string>
+    <string name="allow_camera">Allow camera</string>
+    <string name="open_settings">Open settings</string>
+    <string name="camera_error">Couldn\'t start the camera: %1$s</string>
+    <string name="continue_label">Continue</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Pay screen -->
+    <string name="pay_title">Pay</string>
+    <string name="paying_to">Paying</string>
+    <string name="amount_not_set">Amount not set</string>
+    <string name="simulate_title">Simulate result</string>
+    <string name="simulate_subtitle">Choose how the sandbox should resolve this payment</string>
+    <string name="result_success">Success</string>
+    <string name="result_failure">Failure</string>
+    <string name="failure_reason">Failure reason</string>
+    <string name="details_title">Transaction details</string>
+    <string name="detail_vpa">UPI ID</string>
+    <string name="detail_tid">Transaction ID</string>
+    <string name="detail_tr">Reference</string>
+    <string name="pay_amount">Pay %1$s</string>
+    <string name="pay_no_amount">Pay now</string>
+    <string name="simulate_failure">Simulate failure</string>
+    <string name="secured_by">Secured by UPI · Cashfree sandbox</string>
+    <string name="copied">Transaction ID copied</string>
+    <string name="processing_title">Processing payment</string>
+    <string name="processing_body">Please don\'t press back or close the app</string>
+    <string name="processing_wait">Hold on, the payment is being processed</string>
+    <string name="no_internet">No internet connection</string>
+
+    <!-- Result -->
+    <string name="payment_successful">Payment successful</string>
+    <string name="payment_failed">Payment failed</string>
+    <string name="paid_to">Paid to %1$s</string>
+    <string name="to_payee">To %1$s</string>
+    <string name="result_txn_id">UPI transaction ID · %1$s</string>
+    <string name="done">Done</string>
+
+    <!-- Cancel dialog -->
+    <string name="cancel_title">Cancel this payment?</string>
+    <string name="cancel_body">The merchant will be told you declined the payment.</string>
+    <string name="cancel_confirm">Cancel payment</string>
+    <string name="cancel_keep">Keep paying</string>
 </resources>
